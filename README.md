@@ -1,13 +1,13 @@
 # HIBISCUS
 
-HIBISCUS estimates how SNP heritability changes with age. From genotypes, one quantitative phenotype
-and the age at which it was measured, it estimates the age-varying SNP heritability h²(t) and the
-genetic-correlation surface R_G(t₁, t₂) between ages, with standard errors, by kernel-weighted
-Haseman–Elston regression on a sparse genomic-relationship (GRM) edge set. It then tests two
-hypotheses: the **h² test** (H₀: h²(t) is constant over age) and the **correlation test**
-(H₀: R_G(t₁, t₂) = 1 for all ages, i.e. the same genetic effects act at every age), and combines
-them into a joint p-value, **p_joint = ACAT(p_h2, p_corr)**. The package is pure Python (numpy, scipy,
-pandas, matplotlib); the toy example below runs in about two minutes on a laptop.
+HIBISCUS estimates how SNP heritability changes with age. It estimates the age-varying SNP
+heritability h²(t) and the genetic-correlation surface R_G(t₁, t₂) between ages.
+
+Three statistical tests: (1) the **h² test**, H₀: h²(t) is constant over age; (2) the **correlation
+test**, H₀: R_G(t₁, t₂) = 1 for all ages, i.e. the same genetic effects act at every age; (3) the
+**joint test**, p_joint = ACAT(p_h2, p_corr), which combines the two.
+
+The package is implemented in Python. The toy example below runs in about two minutes on a laptop.
 
 ## Table of contents
 * [Installation](#hammer-installation)
